@@ -1,19 +1,18 @@
 # RLengine 8.0 — Demo Notice
 
 > **Status:** Possible Demo Build (Not Yet Published)  
-> **Visibility:** Private Draft  
-> **Build Type:** New 8.0 Build — Trimmed / Limited Demo
+> **Build Type:** Same Current 8.0 Build — Trimmed / Limited Demo
 
 ---
 
 ## About the Demo
 
-I **may release a public demo of RLengine 8.0** to let people try the current generation early.
+I **may release a public demo of RLengine 8.0** to let people try it early.
 
 If published, this demo will be:
 
-- **A new build** compiled from the latest RLengine 8.0 codebase (not an old 7.x archive).
-- **Trimmed down (cut feature set)** compared to the full RLengine 8.0 release — focused on showcasing the core editor and engine rather than shipping every subsystem.
+- **The exact same current RLengine 8.0 build I use**, just **trimmed down** for public preview (not a separate older build).
+- **Cut / limited in features** compared to the full RLengine 8.0 release.
 
 ---
 
@@ -21,12 +20,12 @@ If published, this demo will be:
 
 | Aspect | Possible 8.0 Demo | Full RLengine 8.0 Release |
 | --- | --- | --- |
-| Codebase | New RLengine 8.0 build | Complete RLengine 8.0 build |
-| Scope | **Trimmed / stripped-down** preview | Full feature set |
-| Stability | Experimental showcase; some bugs may still exist | Polished release target |
+| Build | **Same current 8.0 build** | Complete RLengine 8.0 build |
+| Scope | **Trimmed / stripped-down** version | Full feature set |
+| Stability | Experimental preview; some bugs may still exist | Polished release target |
 | Full Public Release | Separate from full release | Planned once polish & world-gen are done |
 
-> Note: The full **RLengine 8.0** release remains **release-only** (no full alpha builds planned). A trimmed demo, if released, is solely a lightweight preview.
+> Note: The full **RLengine 8.0** release remains **release-only** (no full alpha builds planned). A trimmed demo, if released, is simply a cut-down version of the current 8.0 build.
 
 ---
 
