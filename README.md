@@ -1,6 +1,5 @@
 # RLengine 8.0 — Demo Notice
 
-> **Status:** Possible Demo Build (Not Yet Published)  
 > **Build Type:** Same Current 8.0 Build — Trimmed / Limited Demo
 
 ---
